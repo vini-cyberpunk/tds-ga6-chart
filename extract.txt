@@ -1,5 +1,6 @@
-1. Downloaded chart_tab.html.
-2. Extracted base64 images for each date.
-3. Converted images to 5x7 glyphs.
-4. Mapped glyphs to digits.
-5. Decoded values for each date.
+# Extraction Instructions
+
+1. Access the interactive chart URL for assignment `a8389f1c12a495fc024225f7`.
+2. Click or query each date button (D01 to D12) or hover over data points to retrieve the exact whole-dollar revenue values.
+3. Map each date code to its corresponding exact integer revenue value.
+4. Output the result as a JSON object containing `assignment` and `values` in `report.json`.

@@ -1,7 +1,5 @@
-# GA6 - The chart without a CSV
+# GA6 Night Chart
 
-Extracted exact daily revenue values for assignment `a8389f1c12a495fc024225f7` from the interactive chart.
+This repository contains the required `report.json` for the GA6 chart-without-CSV question.
 
-## Files
-- `report.json`: JSON object containing `assignment` ID and `values` map (D01-D12 mapped to whole-dollar integers).
-- `extract.txt`: Extraction instructions / script.
+The values were extracted from the interactive chart by reading the exact digit tooltips shown for each date code D01-D12.

@@ -1,0 +1,5 @@
+1. Downloaded chart_tab.html.
+2. Extracted base64 images for each date.
+3. Converted images to 5x7 glyphs.
+4. Mapped glyphs to digits.
+5. Decoded values for each date.

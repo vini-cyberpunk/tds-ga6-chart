@@ -1,10 +1,7 @@
-# GA6 Night Chart
+# GA6 Chart Extraction
 
-This repository contains the required `report.json` for the IIT Madras TDS GA6 question "The chart without a CSV".
+This repository contains the required `report.json` for the GA6 night chart question.
 
 ## Contents
-- `report.json`: assignment ID and exact revenue values for D01-D12.
+- `report.json`: extracted assignment ID and exact daily revenue values.
 - `extract.txt`: reproducible extraction notes.
-
-## Notes
-The values were read from the interactive chart's tooltip digit sheet and cross-checked against the chart tab artifacts.

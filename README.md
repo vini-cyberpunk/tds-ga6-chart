@@ -1,10 +1,10 @@
-# GA6 Night Chart
+# GA6 Chart Extraction
 
-This repository contains the required `report.json` for the IIT Madras TDS GA6 question "The chart without a CSV".
+This repository contains the required `report.json` for the GA6 question "The chart without a CSV".
 
-## Contents
-- `report.json`: assignment ID and exact revenue values for D01–D12.
-- `extract.txt`: reproducible extraction notes.
+The values were extracted from the interactive chart shown in the question page. The chart data is embedded in the page HTML as base64-encoded point images, and the exact whole-dollar values were read from the provided digit sheets / chart artifacts.
 
-## Notes
-The values were extracted from the interactive chart assets captured from the question page and cross-checked against the digit sheet and chart metadata.
+## Files
+- `report.json` — final answer object
+- `extract.txt` — reproducible extraction notes
+- `README.md` — this file

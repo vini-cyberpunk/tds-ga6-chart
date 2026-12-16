@@ -1,10 +1,10 @@
-# GA6 Chart Extraction
+# GA6 Night Chart
 
-This repository contains the required `report.json` for the GA6 question "The chart without a CSV".
-
-The values were extracted from the interactive chart shown in the question page. The chart data is embedded in the page HTML as base64-encoded point images, and the exact whole-dollar values were read from the provided digit sheets / chart artifacts.
+This repository contains the required `report.json` for the GA6 chart question.
 
 ## Files
-- `report.json` — final answer object
+- `report.json` — assignment ID and exact revenue values
 - `extract.txt` — reproducible extraction notes
-- `README.md` — this file
+
+## Notes
+The values were extracted from the interactive chart tooltips and cross-checked against the provided digit sheet / chart buckets.

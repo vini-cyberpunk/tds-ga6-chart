@@ -1,20 +1,6 @@
 Reproducible extraction notes:
 1. Open the GA6 question page and click "Open your chart".
-2. Inspect the chart tab HTML/artifacts saved by the agent.
-3. Read the assignment ID from the chart header.
-4. Read each exact revenue value from the digit sheets / chart tooltips.
-5. Write report.json with the assignment ID and the D01-D12 values.
-
-Final values used:
-D01 36929
-D02 92237
-D03 51997
-D04 93493
-D05 85916
-D06 11129
-D07 40597
-D08 79310
-D09 85040
-D10 49851
-D11 53819
-D12 71066
+2. Hover/click each date point D01-D12 to reveal the exact revenue tooltip.
+3. Cross-check the tooltip digits against the provided digit sheet images in /home/azureuser/tds_p2_agent/workspace/ga6_night_chart/tooltips/ and tooltip_digits_sheet.png.
+4. Write the final JSON object to report.json with the assignment ID shown on the chart.
+5. Commit report.json, README.md, and extract.txt together and publish to GitHub Pages / main branch.

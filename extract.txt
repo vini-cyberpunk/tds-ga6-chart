@@ -1,5 +1,20 @@
-Reproducible extraction instructions:
-1. Open the GA6 chart tab.
-2. Read the exact whole-dollar values from the tooltip digit sheet for D01-D12.
-3. Create report.json with the assignment ID shown on the chart and the mapped values.
-4. Include README.md and extract.txt in the same commit.
+Reproducible extraction notes:
+1. Open the GA6 question page and click "Open your chart".
+2. Use the chart's date buttons D01-D12 to reveal each exact revenue value.
+3. Cross-check each value against the captured tooltip digit sheet and OCR cross-check table.
+4. Create report.json with the assignment ID shown on the chart and the D01-D12 whole-dollar values.
+5. Commit report.json, README.md, and extract.txt together, then publish the commit and submit the report.json permalink.
+
+Values used:
+D01 96929
+D02 92237
+D03 51997
+D04 93493
+D05 85916
+D06 11129
+D07 40597
+D08 79310
+D09 85040
+D10 49851
+D11 53819
+D12 71066
